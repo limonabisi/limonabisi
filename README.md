@@ -19,11 +19,8 @@
 ```text
 limonabisi@arm64
 ────────────────────────────────────────────────────────────────────
-Location : İstanbul, Turkey
 Focus    : Bare-metal bring-up, UEFI (EDK2 / Project Mu), U-Boot,
            mainline Linux drivers, Device Tree & ACPI for ARM64
-Targets  : Samsung Galaxy Tab A7 10.4 (SM-T500 / SM6115 / gta4l)
-           Orange Pi Zero 2W (Allwinner H618)
 OS Stack : postmarketOS · Arch Linux ARM · Mainline Linux 7.2 · WoA
 ```
 
@@ -60,9 +57,3 @@ Full open-source bring-up stack — from bootloader and UEFI firmware to mainlin
            │
            └──▶ TianoCore EDK2 / Mu ──▶ ACPI / Device Tree ──▶ Windows on ARM / Linux (EL2)
 ```
-
----
-
-<div align="center">
-  <sub>Hardware bring-up, firmware hacking & turning ARM devices into proper open computers.</sub>
-</div>
