@@ -2,8 +2,6 @@
 
 # `limonabisi` 🍋
 
-**UEFI Firmware · Bootloaders · Mainline Linux · ARM64 Hardware Porting**
-
 <p>
   <img src="https://img.shields.io/badge/C-181B24?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
   <img src="https://img.shields.io/badge/ARM64_Assembly-181B24?style=flat-square&logo=arm&logoColor=0091BD" alt="ARM64 Assembly" />
