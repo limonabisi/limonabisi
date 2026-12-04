@@ -14,14 +14,6 @@
 
 </div>
 
-```text
-limonabisi@arm64
-────────────────────────────────────────────────────────────────────
-Focus    : Bare-metal bring-up, UEFI (EDK2 / Project Mu), U-Boot,
-           mainline Linux drivers, Device Tree & ACPI for ARM64
-OS Stack : postmarketOS · Arch Linux ARM · Mainline Linux 7.2 · WoA
-```
-
 ---
 
 ### Projects
